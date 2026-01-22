@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quizopia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>QUIZZ APP</h1>
+  <div class="card-container">
+    <div class="card" onclick="startQuiz('history')">Indian History</div>
+    <div class="card" onclick="startQuiz('gk')">General Knowledge</div>
+    <div class="card" onclick="startQuiz('science')">Science</div>
+    <div class="card" onclick="startQuiz('math')">Mathematics</div>
+    <div class="card" onclick="startQuiz('geography')">Indian Geography</div>
+  </div>
+
+  <div id="quiz-section" class="hidden">
+    <div id="question-container">
+      <div id="question"></div>
+      <div id="options"></div>
+      <div id="feedback"></div>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+      <button id="back-btn" onclick="prevQuestion()">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
